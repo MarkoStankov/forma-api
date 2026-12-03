@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Marko Petrović",
+    "specialty": "Snaga i kondicija • 8 godina iskustva",
+    "rating": 4.9,
+    "pricePerMonth": 18000,
+    "bio": "Verujem u pametan rad, ne u prečice. Zajedno gradimo snagu, sigurnu tehniku i navike koje ostaju."
+  },
+  {
+    "id": 2,
+    "name": "Ana Nikolić",
+    "specialty": "Mobilnost i pilates • 6 godina iskustva",
+    "rating": 4.8,
+    "pricePerMonth": 15000,
+    "bio": "Radim na pokretljivosti, držanju i kontroli tela. Pogodno za početnike i za oporavak posle povreda."
+  },
+  {
+    "id": 3,
+    "name": "Stefan Ilić",
+    "specialty": "Funkcionalni trening • 10 godina iskustva",
+    "rating": 4.8,
+    "pricePerMonth": 20000,
+    "bio": "Treninzi koji ti pomažu u svakodnevnom životu: snaga, balans i izdržljivost kroz složene pokrete."
+  },
+  {
+    "id": 4,
+    "name": "Jelena Marković",
+    "specialty": "Kardio i izdržljivost • 5 godina iskustva",
+    "rating": 4.7,
+    "pricePerMonth": 14000,
+    "bio": "Planovi za trčanje, kondiciju i mršavljenje, prilagođeni tvom tempu i rasporedu."
+  },
+  {
+    "id": 5,
+    "name": "Nemanja Stojanović",
+    "specialty": "Bodybuilding • 9 godina iskustva",
+    "rating": 4.9,
+    "pricePerMonth": 22000,
+    "bio": "Hipertrofija, ishrana i napredovanje korak po korak, uz praćenje svakog treninga."
+  },
+  {
+    "id": 6,
+    "name": "Milica Jovanović",
+    "specialty": "Joga i mobilnost • 7 godina iskustva",
+    "rating": 4.8,
+    "pricePerMonth": 16000,
+    "bio": "Spoj joge i mobilnosti za smanjenje napetosti, bolji san i stabilniji centar tela."
+  }
+]
